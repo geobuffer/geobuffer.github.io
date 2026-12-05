@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gbuffer.jarak",
+      "sha256_cert_fingerprints": [
+        "EA:FC:78:EB:14:68:1C:44:FA:96:0F:6E:1A:01:08:1D:4B:EC:C0:32:44:EB:84:71:C9:B7:F7:89:70:58:9F:24",
+        "33:E6:D7:A3:F5:5E:0D:08:29:9A:CA:28:A3:66:0D:11:85:C2:16:DB:FC:CF:7B:41:3F:E4:28:63:DC:63:06:A9"
+      ]
+    }
+  }
+]
